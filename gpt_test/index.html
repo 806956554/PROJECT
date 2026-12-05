@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e6">
+  <title>鹈鹕骑自行车</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: clamp(20px, 5vw, 72px);
+      background: #f8f2e6;
+      color: #163c38;
+      font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+    }
+    main { width: min(100%, 970px); }
+    h1 {
+      margin: 0 0 .45em;
+      font-size: clamp(1.9rem, 5vw, 4.4rem);
+      letter-spacing: .07em;
+      text-align: center;
+    }
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 2px solid #163c38;
+      border-radius: clamp(10px, 3vw, 26px);
+      box-shadow: 0 12px 0 -5px #d6c4a5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>鹈鹕骑自行车</h1>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 570" role="img" aria-labelledby="scene-title scene-description">
+      <title id="scene-title">海边骑车的鹈鹕</title>
+      <desc id="scene-description">一只戴着红围巾的白色鹈鹕骑着墨绿色自行车，长长的橙色喙迎着海风。</desc>
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#99d0ca"/>
+          <stop offset="1" stop-color="#e7efdb"/>
+        </linearGradient>
+        <g id="wheel">
+          <circle r="104" fill="none" stroke="#213f3d" stroke-width="13"/>
+          <circle r="96" fill="none" stroke="#fcf3dc" stroke-width="4"/>
+          <path d="M-94 0H94 M0-94V94 M-67-67 67 67 M-67 67 67-67 M-87-36 87 36 M-36-87 36 87 M-87 36 87-36 M-36 87 36-87" fill="none" stroke="#587877" stroke-width="1.7"/>
+          <circle r="8" fill="#f6b55a" stroke="#213f3d" stroke-width="3"/>
+        </g>
+      </defs>
+
+      <path fill="url(#sky)" d="M0 0h960v570H0z"/>
+      <circle cx="765" cy="130" r="69" fill="#ffdf91"/>
+      <path d="M49 133c22-19 57-21 82-9 12-28 55-40 86-18 22-16 60-11 80 9M647 69c17-18 39-17 54-6 12-15 32-20 51-12" fill="none" stroke="#f8f4df" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 297c116-32 186-30 295 1 107 31 196 34 305-2 123-40 243-39 360-12v97H0z" fill="#83beb4"/>
+      <path d="M0 335c147-30 238-3 347 11 136 17 214-16 353-23 96-5 176 5 260 22v117H0z" fill="#639c96"/>
+      <path d="M84 365h96m575-5h92m-41 17h88M28 392h65m634-80h65" stroke="#c4e0cf" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M0 440c151-49 252-25 381-7 199 28 369 16 579-21v158H0z" fill="#e6cda0"/>
+      <path d="M0 482c196-41 353 34 585 29 127-3 235-18 375-61v120H0z" fill="#f5e4c4"/>
+      <path d="M0 535c178-37 337 28 557 22 147-4 263-29 403-65" fill="none" stroke="#d7b785" stroke-width="3" stroke-dasharray="18 20"/>
+      <ellipse cx="502" cy="534" rx="306" ry="12" fill="#c49e74" opacity=".45"/>
+
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <use href="#wheel" x="308" y="421"/>
+        <use href="#wheel" x="686" y="421"/>
+        <path d="M308 421 414 321l58 100H308m164 0 156-113-214 13m214-13 58 113m-58-113-14-40 29-28h30m-259 81-13-32" fill="none" stroke="#224541" stroke-width="12"/>
+        <path d="M325 407 414 321m64 91 148-103m-196 13 191-12m11 12 48 86" fill="none" stroke="#7eb39a" stroke-width="2.8"/>
+        <path d="M374 287q24-8 54 1l-7 9h-38z" fill="#ae6341" stroke="#224541" stroke-width="4"/>
+        <path d="M640 241h35" stroke="#ae6341" stroke-width="11"/>
+        <path d="M310 414l159-12m-159 26 164 10" fill="none" stroke="#526866" stroke-width="3"/>
+        <circle cx="472" cy="421" r="19" fill="#e9cd97" stroke="#224541" stroke-width="4"/>
+        <path d="m472 421 21 25m-11 1h23" fill="none" stroke="#224541" stroke-width="5"/>
+
+        <path d="M401 268c15 25 45 58 75 79l-15 48" fill="none" stroke="#a76240" stroke-width="10"/>
+        <path d="M456 393q13-8 29-2l-7 4 12 4q-14 7-34 2z" fill="#d98848" stroke="#8e5138" stroke-width="2"/>
+        <path d="M328 218q-23-3-49-20 13 30 50 50" fill="#dfe9d9" stroke="#294743" stroke-width="4"/>
+        <path d="M320 225c25-32 82-43 133-44 23-1 42-15 54-41 13-27 17-53 42-66 23-12 51-4 64 11 13 14 13 35 1 51-13 16-30 21-44 30-12 9-13 29-24 50-21 42-50 61-96 76-52 17-106 6-131-23-10-12-10-29 1-44z" fill="#fff9e8" stroke="#294743" stroke-width="4"/>
+        <path d="M544 83c-8-8-17-13-32-13 14 12 10 20 6 31" fill="#fff9e8" stroke="#294743" stroke-width="4"/>
+        <path d="M599 106c42 3 98 9 162 18-22 17-68 24-109 23-22-1-42-10-53-24z" fill="#e89a58" stroke="#6b503b" stroke-width="3.5"/>
+        <path d="M597 103c18-7 54-11 83-6 37 5 74 13 104 24-10 9-38 9-58 7l-125-8z" fill="#ffcf76" stroke="#6b503b" stroke-width="3.5"/>
+        <path d="M607 128q58 23 122 6" fill="none" stroke="#b16f42" stroke-width="2"/>
+        <circle cx="582" cy="101" r="12" fill="#f0bc67"/>
+        <circle cx="584" cy="101" r="7" fill="#223f3b"/>
+        <circle cx="586" cy="99" r="2.4" fill="#fff9e8"/>
+
+        <path d="M514 145q22 12 48 24l-6 16q-31-3-56-22z" fill="#c75342" stroke="#7e4134" stroke-width="3"/>
+        <path d="M509 151c-26 4-68 3-105-17l15 18-22 4c32 22 77 25 107 10" fill="#d7634d" stroke="#7e4134" stroke-width="3"/>
+        <path d="M516 152q-13 4-13 16l14 6q7-9 8-17z" fill="#ed8566" stroke="#7e4134" stroke-width="2"/>
+
+        <path d="M363 233c26-23 66-30 111-25 32 3 49 13 78 25 28 11 49 13 68 6 7-3 16-5 22 0-4 7-12 13-28 16-36 8-71-3-99-10-7 16-31 31-59 39-39 11-74-1-94-21-8-8-7-21 1-30z" fill="#e2eae0" stroke="#294743" stroke-width="3.5"/>
+        <path d="M386 247q29 18 62 12m-50 5q22 14 49 9m-13-39q27-6 53-2" fill="none" stroke="#829c92" stroke-width="2.5"/>
+        <path d="M447 284q-7 35 40 61l-1 98" fill="none" stroke="#a36140" stroke-width="11"/>
+        <path d="M480 439q14-4 30 1l-8 5 12 4q-14 7-34 1z" fill="#f0ae60" stroke="#8e5138" stroke-width="2.5"/>
+      </g>
+      <path d="M47 473q-6-17-20-26m23 24q1-23 12-30m-11 34q7-13 22-16m824 27q-6-20-23-28m25 25q3-24 14-32m-10 30q8-13 22-16" fill="none" stroke="#708d70" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </main>
+</body>
+</html>
